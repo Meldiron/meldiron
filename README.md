@@ -104,4 +104,6 @@
 
 > Matej "Meldiron" Bačo: Engineering lead from Czech Republic in love with everything open-source.
 
-
+<!-- u8views:start -->
+[![Meldiron profile views](https://u8views.com/api/v1/github/profiles/19310830/views/day-week-month-total-count.svg)](https://u8views.com/github/Meldiron)
+<!-- u8views:end -->
